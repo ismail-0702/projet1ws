@@ -1,0 +1,1 @@
+Cette application Android permet la gestion et l'enregistrement d'étudiants via un service web distant. Elle illustre l'intégration d'une architecture mobile-serveur utilisant Volley pour les communications réseau et PHP/MySQL pour la persistance des données.
